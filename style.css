@@ -1,0 +1,224 @@
+/* Basic setup */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #f0f2f5;
+  background-color: #0e131f;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+a {
+  color: #f4b95f;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Header with Flexbox */
+header {
+  background-color: #161d2f;
+  border-bottom: 1px solid #2b3550;
+}
+
+.navbar {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+}
+
+nav a {
+  color: #d6dceb;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f4b95f;
+  text-decoration: none;
+}
+
+/* Main content */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  padding: 40px 0;
+  border-bottom: 1px solid #2b3550;
+}
+
+section:last-of-type {
+  border-bottom: none;
+}
+
+h1 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+h2 {
+  font-size: 28px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  color: #f4b95f;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+}
+
+.hero p {
+  max-width: 620px;
+  margin: 0 auto 20px;
+  color: #c7d0e4;
+}
+
+/* Link button with linear-gradient and border-radius */
+.button {
+  display: inline-block;
+  margin-bottom: 28px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #f4a261, #f4c95d);
+  color: #111622;
+  font-weight: bold;
+}
+
+.button:hover {
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.image-box {
+  background-color: #161d2f;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #2b3550;
+}
+
+.caption {
+  margin: 10px 0 2px;
+  font-size: 14px;
+  color: #b4bed4;
+  text-align: center;
+}
+
+/* Sun section with CSS Grid */
+.sun-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.sun-info p {
+  margin-top: 0;
+  color: #c7d0e4;
+}
+
+.sun-info ul {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.sun-info li {
+  margin-bottom: 6px;
+}
+
+details {
+  background-color: #161d2f;
+  border: 1px solid #2b3550;
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: #f4b95f;
+}
+
+details p {
+  margin: 10px 0 0;
+  color: #c7d0e4;
+}
+
+/* Facts section with CSS Grid */
+.facts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.fact-card {
+  background-color: #161d2f;
+  border: 1px solid #2b3550;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.fact-card p {
+  margin: 0;
+  color: #c7d0e4;
+}
+
+/* Footer */
+footer {
+  background-color: #161d2f;
+  border-top: 1px solid #2b3550;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #b4bed4;
+}
+
+footer p {
+  margin: 6px 0;
+}
+
+/* Mobile view */
+@media (max-width: 700px) {
+  .sun-grid,
+  .facts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+}
